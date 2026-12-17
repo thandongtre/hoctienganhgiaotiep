@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hoctienganhgiaotiep.pages.dev/sitemap.xml
